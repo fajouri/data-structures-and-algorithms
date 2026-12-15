@@ -1,0 +1,1 @@
+Validated: PowerPoint generated with native notes; notebook JSON generated; sorting functions passed empty/singleton/duplicate/sorted/reverse correctness checks; benchmark sample executed. Not run: official repository validator or large-scale 10⁴–10⁷ benchmark. Academic review pending.
